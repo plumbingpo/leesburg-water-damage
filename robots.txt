@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationleesburg.com/sitemap.xml
